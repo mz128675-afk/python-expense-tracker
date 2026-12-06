@@ -1,0 +1,181 @@
+
+Welcome to the Expense Tracker!
+Add your expenses, see the totals, and find where the money goes.
+==================================================
+  EXPENSE TRACKER  —  Mirza Zubair
+  Track your spending, see where the money goes
+==================================================
+  1. Add an expense
+  2. List all expenses
+  3. Expenses by category
+  4. Summary (totals + breakdown)
+  5. Delete an expense
+  6. Load sample data (5 expenses, Rs 11,900)
+  0. Exit
+--------------------------------------------------
+Your choice (0-6):   Please choose one of: 0, 1, 2, 3, 4, 5, 6.
+Your choice (0-6): 
+  Loaded 5 sample expenses. Total is now Rs 11,900.
+==================================================
+  EXPENSE TRACKER  —  Mirza Zubair
+  Track your spending, see where the money goes
+==================================================
+  1. Add an expense
+  2. List all expenses
+  3. Expenses by category
+  4. Summary (totals + breakdown)
+  5. Delete an expense
+  6. Load sample data (5 expenses, Rs 11,900)
+  0. Exit
+--------------------------------------------------
+Your choice (0-6): 
+  --- All expenses ---
+  No.  Date         Category             Amount   Description
+  ------------------------------------------------------------------------
+  1    2026-11-26   Transport            Rs 200   Bus fare to university
+  2    2026-11-25   Food               Rs 3,500   Grocery shopping
+  3    2026-11-24   Bills              Rs 4,200   Electricity bill
+  4    2026-11-23   Shopping           Rs 2,800   New headphones
+  5    2026-11-22   Entertainment      Rs 1,200   Movie night
+  Total: Rs 11,900 (5 expenses)
+==================================================
+  EXPENSE TRACKER  —  Mirza Zubair
+  Track your spending, see where the money goes
+==================================================
+  1. Add an expense
+  2. List all expenses
+  3. Expenses by category
+  4. Summary (totals + breakdown)
+  5. Delete an expense
+  6. Load sample data (5 expenses, Rs 11,900)
+  0. Exit
+--------------------------------------------------
+Your choice (0-6): 
+  --- Summary ---
+  Total spent:   Rs 11,900
+  Expenses:      5
+  Average each:  Rs 2,380
+  Biggest:       Electricity bill — Rs 4,200 (Bills, 2026-11-24)
+
+  Spending by category:
+    Bills          ##############################     Rs 4,200  (35%)
+    Food           #########################          Rs 3,500  (29%)
+    Shopping       ####################               Rs 2,800  (24%)
+    Entertainment  #########                          Rs 1,200  (10%)
+    Transport      #                                    Rs 200  (2%)
+==================================================
+  EXPENSE TRACKER  —  Mirza Zubair
+  Track your spending, see where the money goes
+==================================================
+  1. Add an expense
+  2. List all expenses
+  3. Expenses by category
+  4. Summary (totals + breakdown)
+  5. Delete an expense
+  6. Load sample data (5 expenses, Rs 11,900)
+  0. Exit
+--------------------------------------------------
+Your choice (0-6): 
+  --- Add an expense ---
+  Description (e.g. Grocery shopping):   Amount in Rs (e.g. 250):   Please type a number bigger than 0 (e.g. 250 or 250.50).
+  Amount in Rs (e.g. 250):   Categories:
+    1. Food
+    2. Transport
+    3. Shopping
+    4. Bills
+    5. Entertainment
+    6. Other
+  Category (1-6):   Please choose a number from 1 to 6.
+  Category (1-6):   Date [YYYY-MM-DD, Enter = today 2026-12-06]:   Added: Chai with friends — Rs 250 (Food, 2026-12-06). Total is now Rs 12,150.
+==================================================
+  EXPENSE TRACKER  —  Mirza Zubair
+  Track your spending, see where the money goes
+==================================================
+  1. Add an expense
+  2. List all expenses
+  3. Expenses by category
+  4. Summary (totals + breakdown)
+  5. Delete an expense
+  6. Load sample data (5 expenses, Rs 11,900)
+  0. Exit
+--------------------------------------------------
+Your choice (0-6): 
+  --- Expenses by category ---
+  Categories:
+    1. Food
+    2. Transport
+    3. Shopping
+    4. Bills
+    5. Entertainment
+    6. Other
+  Category (1-6): 
+  --- Food expenses ---
+  No.  Date         Category             Amount   Description
+  ------------------------------------------------------------------------
+  1    2026-12-06   Food                 Rs 250   Chai with friends
+  2    2026-11-25   Food               Rs 3,500   Grocery shopping
+  Total: Rs 3,750 (2 expenses)
+==================================================
+  EXPENSE TRACKER  —  Mirza Zubair
+  Track your spending, see where the money goes
+==================================================
+  1. Add an expense
+  2. List all expenses
+  3. Expenses by category
+  4. Summary (totals + breakdown)
+  5. Delete an expense
+  6. Load sample data (5 expenses, Rs 11,900)
+  0. Exit
+--------------------------------------------------
+Your choice (0-6): 
+  --- All expenses ---
+  No.  Date         Category             Amount   Description
+  ------------------------------------------------------------------------
+  1    2026-12-06   Food                 Rs 250   Chai with friends
+  2    2026-11-26   Transport            Rs 200   Bus fare to university
+  3    2026-11-25   Food               Rs 3,500   Grocery shopping
+  4    2026-11-24   Bills              Rs 4,200   Electricity bill
+  5    2026-11-23   Shopping           Rs 2,800   New headphones
+  6    2026-11-22   Entertainment      Rs 1,200   Movie night
+  Total: Rs 12,150 (6 expenses)
+  Number to delete (0 to cancel):   Please type a number from 1 to 6 (or 0 to cancel).
+  Number to delete (0 to cancel):   Delete 'Chai with friends' — Rs 250? (y/N):   Deleted. Total is now Rs 11,900.
+==================================================
+  EXPENSE TRACKER  —  Mirza Zubair
+  Track your spending, see where the money goes
+==================================================
+  1. Add an expense
+  2. List all expenses
+  3. Expenses by category
+  4. Summary (totals + breakdown)
+  5. Delete an expense
+  6. Load sample data (5 expenses, Rs 11,900)
+  0. Exit
+--------------------------------------------------
+Your choice (0-6): 
+  --- Summary ---
+  Total spent:   Rs 11,900
+  Expenses:      5
+  Average each:  Rs 2,380
+  Biggest:       Electricity bill — Rs 4,200 (Bills, 2026-11-24)
+
+  Spending by category:
+    Bills          ##############################     Rs 4,200  (35%)
+    Food           #########################          Rs 3,500  (29%)
+    Shopping       ####################               Rs 2,800  (24%)
+    Entertainment  #########                          Rs 1,200  (10%)
+    Transport      #                                    Rs 200  (2%)
+==================================================
+  EXPENSE TRACKER  —  Mirza Zubair
+  Track your spending, see where the money goes
+==================================================
+  1. Add an expense
+  2. List all expenses
+  3. Expenses by category
+  4. Summary (totals + breakdown)
+  5. Delete an expense
+  6. Load sample data (5 expenses, Rs 11,900)
+  0. Exit
+--------------------------------------------------
+Your choice (0-6): 
+Goodbye — spend wisely, and come back to log the next expense!
